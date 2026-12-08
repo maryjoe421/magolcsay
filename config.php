@@ -4,8 +4,8 @@ header("content-type: text/html; charset=utf-8");
 
 $sql_host = "localhost";    // MySQL szerver ***Ez általában localhost!***
 $sql_felhasznalo = "magolcsay";  // MySQL felhasználónév
-$sql_jelszo = "D74B8F6468";    // MySQL jelszó
-$sql_adatbazis = "880_blog";    // MySQL adatbázis
+$sql_jelszo = "root";    // MySQL jelszó
+$sql_adatbazis = "magolcsay_db";    // MySQL adatbázis
 
 // kapcsolódás a MYSQL szerverhez... Ezt a részt ne változtasd meg!
 // mysql_connect("$sql_host", "$sql_felhasznalo", "$sql_jelszo") or die("Nem lehet csatlakozni a MySQL kiszolgálóhoz!");
